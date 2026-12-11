@@ -1,0 +1,17 @@
+
+body {
+  width: 300px;
+  background: #0f172a;
+  color: #e5e7eb;
+  font-family: Arial;
+  padding: 15px;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.note { font-size: 12px; margin-top: 10px; }
